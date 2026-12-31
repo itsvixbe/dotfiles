@@ -1,0 +1,29 @@
+[Default Applications]
+image/png=sxiv.desktop
+image/jpg=sxiv.desktop
+image/jpeg=sxiv.desktop
+image/webp=sxiv.desktop
+image/tiff=sxiv.desktop
+video/mp4=mpv.desktop
+video/x-matroska=mpv.desktop
+video/mov=mpv.desktop
+text/html=firefox.desktop
+inode/directory=pcmanfm.desktop
+x-scheme-handler/terminal=kitty.desktop
+application/octet-stream=xarchiver.desktop
+application/x-zerosize=nvim.desktop
+application/pdf=org.pwmt.zathura.desktop
+x-scheme-handler/discord-455712169795780630=discord-455712169795780630.desktop
+x-scheme-handler/discord-1159627283506679839=discord-1159627283506679839.desktop
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+audio/flac=org.gnome.Lollypop.desktop
+audio/mp3=org.gnome.Lollypop.desktop
+x-scheme-handler/discord=vesktop.desktop
+x-scheme-handler/discord-460807638964371468=discord-460807638964371468.desktop
+
+[Added Associations]
+application/zip=xarchiver.desktop;
+application/json=nvim.desktop;
+application/octet-stream=xarchiver.desktop;
+application/x-zerosize=nvim.desktop;

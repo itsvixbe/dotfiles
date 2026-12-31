@@ -20,6 +20,8 @@ I am using Hyprland for these dotfiles
 - Thunar
 - Swww
 
+([Rofi Bluetooth](https://github.com/nickclyde/rofi-bluetooth))
+
 # Wallpaper Origins
 
 - aether.png ([@benii22184786 on Twitter](https://x.com/benii22184786/status/1915806988996354173))
@@ -35,3 +37,4 @@ I am using Hyprland for these dotfiles
 - sonic2-mephiles.png ([Sonic Channel](https://sonic.sega.jp/SonicChannel/special/sidestory/sonicpict/20250623_008970/))
 - sonic-cd.jpg ([@SSM_Uug_Naa on Twitter](https://x.com/SSM_Uug_Naa/status/2104116175445922173))
 - tails1.webp ([Sonic Channel](https://sonic.sega.jp/SonicChannel/special/sidestory/sonicpict/20260330_009249/))
+- Liquid.png ([CachyOS Wallpapers](https://github.com/CachyOS/cachyos-wallpapers/blob/develop/usr/share/wallpapers/cachyos-wallpapers/Liquid.png))

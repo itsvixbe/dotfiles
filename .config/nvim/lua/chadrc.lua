@@ -6,8 +6,7 @@
 local M = {}
 
 M.base46 = {
-	theme = "doomchad",
-  transparency = true,
+	theme = "onedark",
 
 	-- hl_override = {
 	-- 	Comment = { italic = true },
