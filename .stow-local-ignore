@@ -1,4 +1,6 @@
 .git
+.gitmodules
+.gitignore
 LICENSE
 README.md
 screenshot.png
