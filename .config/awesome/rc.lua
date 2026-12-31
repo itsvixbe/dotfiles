@@ -323,8 +323,8 @@ root.buttons(gears.table.join(
 -- {{{ Key bindings
 globalkeys = gears.table.join(
 
-    awful.key({}, "XF86AudioRaiseVolume", function() volume_widget.inc() end),
-    awful.key({}, "XF86AudioLowerVolume", function() volume_widget.dec() end),
+    awful.key({}, "XF86AudioRaiseVolume", function() volume_widget.inc(5) end),
+    awful.key({}, "XF86AudioLowerVolume", function() volume_widget.dec(5) end),
     awful.key({}, "XF86AudioMute", function() volume_widget.toggle() end),
 
     awful.key({ modkey,           }, "Print", function () awful.spawn("flameshot screen") end,
